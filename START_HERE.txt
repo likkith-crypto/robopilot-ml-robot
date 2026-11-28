@@ -1,0 +1,9 @@
+RoboPilot ML Robot Simulation
+
+1. Open index.html in Chrome, Edge or Firefox.
+2. Click Start simulation.
+3. Read README.md for training, evaluation and GitHub upload steps.
+4. Find the PDF report, PowerPoint presentation and viva guide in docs/.
+
+No hardware or package installation is needed.
+Python 3.10+ is needed only to retrain or run Python tests.
