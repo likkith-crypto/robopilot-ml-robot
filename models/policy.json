@@ -1,0 +1,96 @@
+{
+  "algorithm": "CART-style decision tree",
+  "features": [
+    "left",
+    "front",
+    "right",
+    "left_minus_right"
+  ],
+  "actions": [
+    "forward",
+    "left",
+    "right"
+  ],
+  "max_depth": 3,
+  "min_leaf": 12,
+  "tree": {
+    "counts": [
+      9022,
+      963,
+      815
+    ],
+    "prediction": 0,
+    "feature": 1,
+    "threshold": 58.02765951337312,
+    "left": {
+      "counts": [
+        0,
+        829,
+        654
+      ],
+      "prediction": 1,
+      "feature": 3,
+      "threshold": -0.08411507390432149,
+      "left": {
+        "counts": [
+          0,
+          0,
+          654
+        ],
+        "prediction": 2
+      },
+      "right": {
+        "counts": [
+          0,
+          829,
+          0
+        ],
+        "prediction": 1
+      }
+    },
+    "right": {
+      "counts": [
+        9022,
+        134,
+        161
+      ],
+      "prediction": 0,
+      "feature": 0,
+      "threshold": 26.963446907530475,
+      "left": {
+        "counts": [
+          0,
+          0,
+          161
+        ],
+        "prediction": 2
+      },
+      "right": {
+        "counts": [
+          9022,
+          134,
+          0
+        ],
+        "prediction": 0,
+        "feature": 2,
+        "threshold": 27.08265144995256,
+        "left": {
+          "counts": [
+            0,
+            134,
+            0
+          ],
+          "prediction": 1
+        },
+        "right": {
+          "counts": [
+            9022,
+            0,
+            0
+          ],
+          "prediction": 0
+        }
+      }
+    }
+  }
+}
